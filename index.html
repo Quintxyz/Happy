@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>จดหมายแห่งรัก</title>
+  <link rel="stylesheet" href="index.css">
+  <link href="https://fonts.googleapis.com/css2?family=Kanit&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="envelope" onclick="openEnvelope()">
+    <div class="flap"></div>
+    <div class="letter">
+      <h2 class="fade-in delay-1">สุขสันต์วันครบรอบ 2 เดือนนะคะ</h2>
+      <p class="fade-in delay-2">รักอ้วนที่สุดเลยขอบคุณนะคะที่คอยอยู่ข้างเค้ามาตลอดขอให้อยู่กับเค้าแบบนี้ไปนานๆนะคะรักเธอนะคะจุ๊บๆ</p>
+      <a href="https://quintxyz.github.io/music/baby.html" class="button fade-in delay-4">กดปุ่มนี้ดูสิคะ</a>
+    </div>
+  </div>
+
+  <script>
+    function openEnvelope() {
+      document.querySelector('.flap').classList.add('flap-open');
+      document.querySelectorAll('.fade-in').forEach(el => {
+        el.classList.add('show');
+      });
+    }
+  </script>
+</body>
+</html>
